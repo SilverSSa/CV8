@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1",
+    "title": "Concepts and Applications of Artificial Intelligence in Healthcare",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "AI/ML",
+    "description": "Advanced certification covering AI applications in healthcare systems",
+    "imageUrl": "https://i.ibb.co/520tmCD/image.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Fundamentals of Blockchain",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "Blockchain",
+    "description": "Comprehensive understanding of blockchain technology and its applications",
+    "imageUrl": "https://i.ibb.co/x6VNQRN/2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Blockchain in the Logistics and Transportation Sector",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "Blockchain",
+    "description": "Specialized knowledge in blockchain applications for logistics",
+    "imageUrl": "https://i.ibb.co/QNLbLxd/3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Ethical Hacking and System Testing",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "Security",
+    "description": "Cybersecurity fundamentals and ethical hacking methodologies",
+    "imageUrl": "https://i.ibb.co/tC9Rhph/4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Data Science Tools",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "Data Science",
+    "description": "Proficiency in modern data science tools and methodologies",
+    "imageUrl": "https://i.ibb.co/By6xPXF/6.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Google MeetUp Hackathon 4",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "Competition",
+    "description": "Participated in Google's prestigious hackathon event",
+    "imageUrl": "https://i.ibb.co/vdh3KTp/7.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Information Representation and Data Organization Course",
+    "issuer": "Training Provider",
+    "date": "24/7/7",
+    "year": 2024,
+    "category": "Data Management",
+    "description": "Advanced data organization and representation techniques",
+    "imageUrl": "https://i.ibb.co/MpxKRDt/Information-Representation-and-Data-Organization-Course-Arabic-1-compressed.jpg"
+  },
+  {
+    "id": "8",
+    "title": "The Basics of NoSQL and NewSQL Big Data Management Mechanism",
+    "issuer": "Training Provider",
+    "date": "24/8/14",
+    "year": 2024,
+    "category": "Database",
+    "description": "Modern database technologies and big data management",
+    "imageUrl": "https://i.ibb.co/N1Gs2zk/The-Basics-of-No-SQL-and-New-SQL-Big-Data-Management-Mechanism-1-compressed.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Neom Trainee Internship with DigiPen",
+    "issuer": "DigiPen Institute",
+    "date": "24/11/14-2025/7/1",
+    "year": 2024,
+    "category": "Internship",
+    "description": "Comprehensive Unity game development internship program focusing on gameplay programming and team collaboration",
+    "imageUrl": "https://blogs.uoregon.edu/newmediaculture/files/2017/02/dplogo-pmrk1e-768x192.png"
+  },
+  {
+    "id": "10",
+    "title": "Applications of Data Science in E-commerce",
+    "issuer": "Google",
+    "date": "2024 Feb",
+    "year": 2024,
+    "category": "Data Science",
+    "description": "Specialized applications of data science in e-commerce platforms",
+    "imageUrl": "https://i.ibb.co/fDbmXST/5.jpg"
+  }
+]

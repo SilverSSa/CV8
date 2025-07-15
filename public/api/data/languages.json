@@ -1,0 +1,7 @@
+[
+  { "id": "1", "name": "Arabic", "level": "Native", "proficiency": 100 },
+  { "id": "2", "name": "English", "level": "Intermediate", "proficiency": 73 },
+  { "id": "3", "name": "Japanese", "level": "Beginner", "proficiency": 25 },
+  { "id": "4", "name": "Turkish", "level": "Beginner", "proficiency": 15 },
+  { "id": "5", "name": "Spanish", "level": "Beginner", "proficiency": 11 }
+]

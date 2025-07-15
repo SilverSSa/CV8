@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Descent (Asteroid Style)",
+    "category": "Game Development",
+    "description": "A fast-paced retro arcade shooter with fluid movement and dynamic enemy spawning.",
+    "role": "Lead Programmer & Producer",
+    "technologies": ["Unity", "C#", "Game Design"],
+    "features": [
+      "Developed player controls, shooting mechanics, and wave progression using C#",
+      "Managed project timeline and scope to meet a 3-day delivery deadline with a 3-person team",
+      "Rescoped game to focus on the core mechanic for efficient completion",
+      "Rescoped visual style by using an initial outline sketch as the final look to save time—since no artist was on the team"
+    ],
+    "imageUrl": "https://img.itch.zone/aW1nLzE5NzY2MDM0LnBuZw==/original/38RGbe.png",
+    "images": [
+      { "url": "https://img.itch.zone/aW1nLzE5NzY2MDM0LnBuZw==/original/38RGbe.png", "caption": "Main gameplay showing asteroid field navigation" },
+      { "url": "https://images.pexels.com/photos/586089/pexels-photo-586089.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Player ship with shooting mechanics" }
+    ],
+    "links": { "itch": "alsfeany.itch.io" }
+  },
+  {
+    "id": "2",
+    "title": "Our Majlis (Match Three)",
+    "category": "Game Development",
+    "description": "A culturally-inspired match-three puzzle game based on traditional Saudi coffee cups.",
+    "role": "Gameplay Programmer & Project Director",
+    "technologies": ["Unity", "Scene Switching", "VFX"],
+    "features": [
+      "Implemented spawning system for coffee cups, swap-matching logic, and auto-match detection",
+      "Added sound effects, visual feedback, and finishing condition logic",
+      "Directed the game's concept and theme integration based on Saudi cultural elements"
+    ],
+    "imageUrl": "https://img.itch.zone/aW1nLzIwMjc4MDc0LnBuZw==/original/2a%2BQQE.png",
+    "images": [
+      { "url": "https://img.itch.zone/aW1nLzIwMjc4MDc0LnBuZw==/original/2a%2BQQE.png", "caption": "Match-three gameplay with Saudi coffee cup theme" },
+      { "url": "https://images.pexels.com/photos/163036/mario-luigi-yoschi-figures-163036.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Cultural elements and visual feedback system" }
+    ],
+    "links": { "itch": "alsfeany.itch.io" }
+  },
+  {
+    "id": "3",
+    "title": "Boo PinBall",
+    "category": "Game Development",
+    "description": "A horror-themed pinball game with interactive physics and supernatural elements.",
+    "role": "Gameplay & Physics Programmer",
+    "technologies": ["Unity", "Physics Simulation", "Game Design"],
+    "features": [
+      "Built custom pinball physics, bumpers, and interactive scoring systems",
+      "Designed scene transitions and dynamic feedback mechanisms"
+    ],
+    "imageUrl": "https://i.imgur.com/lanbg1K.png",
+    "images": [
+      { "url": "https://i.imgur.com/lanbg1K.png", "caption": "Horror-themed pinball table with supernatural elements" },
+      { "url": "https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Physics simulation and scoring system" }
+    ],
+    "links": { "itch": "alsfeany.itch.io" }
+  },
+  {
+    "id": "4",
+    "title": "BrickStorm: Order & Chaos",
+    "category": "Game Development",
+    "description": "A fast-paced brick breaker featuring dimensional shifts between Order and Chaos realms.",
+    "role": "Lead Gameplay Programmer",
+    "technologies": ["Unity", "Scene Switching", "VFX"],
+    "features": [
+      "Programmed dual-scene transitions and black hole mechanics",
+      "Designed reactive tentacle hazards and escalating difficulty",
+      "Built 3-life system with immersive visual feedback and control feel",
+      "Managed project scaling to balance gameplay, art, sound, and theme integration under the Chaos vs. Order concept"
+    ],
+    "imageUrl": "https://i.ibb.co/wFZTdsSS/brickstorm.png",
+    "images": [
+      { "url": "https://i.ibb.co/wFZTdsSS/brickstorm.png", "caption": "Order realm with structured brick patterns" },
+      { "url": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Chaos realm with dynamic tentacle hazards" }
+    ],
+    "links": { "itch": "alsfeany.itch.io" }
+  },
+  {
+    "id": "5",
+    "title": "AI Assistant through PDF React",
+    "category": "AI/Web Development",
+    "description": "An intelligent PDF processing application with voice input capabilities, built using React and AI technologies.",
+    "role": "Full-Stack Developer",
+    "technologies": ["React", "AI/ML", "Voice Recognition", "PDF Processing"],
+    "features": ["Voice-to-text input", "PDF analysis", "Interactive AI responses", "Real-time processing"],
+    "imageUrl": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "images": [
+      { "url": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "AI interface with PDF processing capabilities" }
+    ]
+  }
+]

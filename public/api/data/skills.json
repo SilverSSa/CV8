@@ -1,0 +1,19 @@
+[
+  { "id": "1", "name": "Unity Engine", "category": "Game Dev", "level": 75 },
+  { "id": "2", "name": "C# Programming", "category": "Technical", "level": 80 },
+  { "id": "3", "name": "Gameplay Programming", "category": "Game Dev", "level": 80 },
+  { "id": "4", "name": "Game Physics", "category": "Game Dev", "level": 60 },
+  { "id": "5", "name": "Scene Management", "category": "Game Dev", "level": 75 },
+  { "id": "6", "name": "VFX & Particle Systems", "category": "Game Dev", "level": 37 },
+  { "id": "7", "name": "Rapid Prototyping", "category": "Game Dev", "level": 70 },
+  { "id": "8", "name": "Team Leadership", "category": "Soft Skills", "level": 85 },
+  { "id": "9", "name": "Project Management", "category": "Soft Skills", "level": 35 },
+  { "id": "10", "name": "JavaScript", "category": "Technical", "level": 46 },
+  { "id": "11", "name": "Python", "category": "Technical", "level": 26 },
+  { "id": "12", "name": "Java", "category": "Technical", "level": 78 },
+  { "id": "13", "name": "Object Oriented Programming", "category": "Technical", "level": 90 },
+  { "id": "14", "name": "Unreal Engine", "category": "Game Dev", "level": 60 },
+  { "id": "15", "name": "Microsoft Office Professional", "category": "Tools", "level": 72 },
+  { "id": "16", "name": "Excel Manipulation", "category": "Tools", "level": 22 },
+  { "id": "17", "name": "Character animation", "category": "Game Dev", "level": 56 }
+]
