@@ -11,6 +11,13 @@ interface DataContextType {
   certifications: Certification[];
   languages: Language[];
   personalInfo: PersonalInfo;
+  data: {
+    skills: Skill[];
+    projects: Project[];
+    certifications: Certification[];
+    languages: Language[];
+    personalInfo: PersonalInfo;
+  };
   syncStatus: SyncStatus;
   lastSyncTime: Date | null;
   isLoading: boolean;
@@ -19,6 +26,8 @@ interface DataContextType {
   updateCertifications: (certifications: Certification[]) => Promise<Certification[]>;
   updateLanguages: (languages: Language[]) => Promise<Language[]>;
   refreshData: () => Promise<void>;
+  exportData: () => string;
+  importData: (jsonData: string) => boolean;
 }
 
 const DataContext = createContext<DataContextType | undefined>(undefined);
@@ -27,24 +36,32 @@ export const DataProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   const [syncStatus, setSyncStatus] = useState<SyncStatus>(() => jsonDB.getSyncStatus());
   const [lastSyncTime, setLastSyncTime] = useState<Date | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
-  const [skills, setSkills] = useState<Skill[]>([]);
-  const [projects, setProjects] = useState<Project[]>([]);
-  const [certifications, setCertifications] = useState<Certification[]>([]);
-  const [languages, setLanguages] = useState<Language[]>([]);
+  
+  // Initialize with default data to prevent undefined errors
+  const [skills, setSkills] = useState<Skill[]>(initialResumeData.skills);
+  const [projects, setProjects] = useState<Project[]>(initialResumeData.projects);
+  const [certifications, setCertifications] = useState<Certification[]>(initialResumeData.certifications);
+  const [languages, setLanguages] = useState<Language[]>(initialResumeData.languages);
   const [personalInfo, setPersonalInfo] = useState<PersonalInfo>(initialResumeData.personalInfo);
 
   const loadAllData = async () => {
-    const [skillsData, projectsData, certificationsData, languagesData] = await Promise.all([
-      skillsDB.getAll(),
-      projectsDB.getAll(),
-      certificationsDB.getAll(),
-      languagesDB.getAll()
-    ]);
+    try {
+      const [skillsData, projectsData, certificationsData, languagesData] = await Promise.all([
+        skillsDB.getAll(),
+        projectsDB.getAll(),
+        certificationsDB.getAll(),
+        languagesDB.getAll()
+      ]);
 
-    setSkills(skillsData);
-    setProjects(projectsData);
-    setCertifications(certificationsData);
-    setLanguages(languagesData);
+      // Only update if we have data, otherwise keep defaults
+      if (skillsData.length > 0) setSkills(skillsData);
+      if (projectsData.length > 0) setProjects(projectsData);
+      if (certificationsData.length > 0) setCertifications(certificationsData);
+      if (languagesData.length > 0) setLanguages(languagesData);
+    } catch (error) {
+      console.error('Error loading data:', error);
+      // Keep using initial data on error
+    }
   };
 
   const refreshData = async () => {
@@ -71,6 +88,7 @@ export const DataProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
         setLastSyncTime(new Date());
       } catch (error) {
         console.error('Failed to load initial data:', error);
+        // Continue with default data
       } finally {
         setIsLoading(false);
       }
@@ -145,12 +163,69 @@ export const DataProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     }
   };
 
+  const exportData = (): string => {
+    const exportData = {
+      skills,
+      projects,
+      certifications,
+      languages,
+      personalInfo,
+      exportDate: new Date().toISOString()
+    };
+    return JSON.stringify(exportData, null, 2);
+  };
+
+  const importData = (jsonData: string): boolean => {
+    try {
+      const data = JSON.parse(jsonData);
+      
+      if (data.skills && Array.isArray(data.skills)) {
+        setSkills(data.skills);
+        skillsDB.save(data.skills);
+      }
+      
+      if (data.projects && Array.isArray(data.projects)) {
+        setProjects(data.projects);
+        projectsDB.save(data.projects);
+      }
+      
+      if (data.certifications && Array.isArray(data.certifications)) {
+        setCertifications(data.certifications);
+        certificationsDB.save(data.certifications);
+      }
+      
+      if (data.languages && Array.isArray(data.languages)) {
+        setLanguages(data.languages);
+        languagesDB.save(data.languages);
+      }
+      
+      if (data.personalInfo && typeof data.personalInfo === 'object') {
+        setPersonalInfo(data.personalInfo);
+      }
+      
+      return true;
+    } catch (error) {
+      console.error('Failed to import data:', error);
+      return false;
+    }
+  };
+
+  // Create data object for backward compatibility
+  const data = {
+    skills,
+    projects,
+    certifications,
+    languages,
+    personalInfo
+  };
+
   const value: DataContextType = {
     skills,
     projects,
     certifications,
     languages,
     personalInfo,
+    data, // Provide data object for components that expect it
     syncStatus,
     lastSyncTime,
     isLoading,
@@ -159,6 +234,8 @@ export const DataProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     updateCertifications,
     updateLanguages,
     refreshData,
+    exportData,
+    importData,
   };
 
   return (
